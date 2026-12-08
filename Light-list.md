@@ -1,4 +1,4 @@
-# Light list  - Minecraft: 26.3
+# Light list  - Minecraft: 26.4
 
  --- 
 
@@ -69,6 +69,8 @@
 * ## Shroomlight
 
 * ## Crying Obsidian
+
+* ## Ice Crystal
 
 * ## Amethyst Cluster
 
